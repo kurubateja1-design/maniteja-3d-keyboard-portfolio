@@ -1,0 +1,28 @@
+{
+  "name": "Kuruba Maniteja",
+  "firstName": "Maniteja",
+  "role": "Aspiring Java Full Stack Developer",
+  "location": "Bengaluru, India",
+  "education": "Computer Science • SJB Institute of Technology",
+  "intro": "I enjoy building useful applications with Java, Spring Boot and databases. I'm growing my skills across the full stack.",
+  "github": "https://github.com/kurubateja1-design",
+  "linkedin": "https://www.linkedin.com/in/maniteja-kuruba-5b62522b0/",
+  "skills": [
+    {"name":"Java","label":"JAVA","key":"J","color":"#e4723e","description":"The language I use to write application logic and solve problems.","category":"Backend"},
+    {"name":"Spring Boot","label":"SPRING","key":"S","color":"#79ba55","description":"Build Java backend applications and connect their layers.","category":"Backend"},
+    {"name":"REST APIs","label":"API","key":"A","color":"#6c99ed","description":"Send requests between the frontend and backend.","category":"Backend"},
+    {"name":"SQL","label":"SQL","key":"Q","color":"#7f96c4","description":"Store, search and update data in a database.","category":"Database"},
+    {"name":"HTML","label":"HTML","key":"H","color":"#d96d4c","description":"Build the structure of a web page.","category":"Frontend"},
+    {"name":"CSS","label":"CSS","key":"C","color":"#5689e8","description":"Style pages and create responsive layouts.","category":"Frontend"},
+    {"name":"JavaScript","label":"JS","key":"D","color":"#d9ad4e","description":"Make web pages interactive.","category":"Frontend"},
+    {"name":"Hibernate","label":"ORM","key":"O","color":"#b9a77a","description":"Connect Java objects with database tables.","category":"Database"},
+    {"name":"MySQL","label":"MYSQL","key":"M","color":"#6292af","description":"Store and manage relational data.","category":"Database"},
+    {"name":"PostgreSQL","label":"PG","key":"P","color":"#6485b5","description":"Work with structured data and SQL.","category":"Database"},
+    {"name":"Git","label":"GIT","key":"G","color":"#cd6d57","description":"Track changes while building a project.","category":"Tools"},
+    {"name":"Postman","label":"POST","key":"T","color":"#e19158","description":"Send and test API requests.","category":"Tools"}
+  ],
+  "projects":[
+    {"name":"Hostel Management System","type":"Java application","tech":["Java","DBMS","SQL"],"description":"A system to manage student, room and fee details. CRUD operations help add, view, update and remove records.","flow":["Java application","CRUD operations","Database"],"accent":"#f1a367"},
+    {"name":"Student Management Backend","type":"REST API backend","tech":["Java","Spring Boot","REST APIs","Hibernate"],"description":"A backend for managing student data. It separates request handling, business logic and data storage into three layers.","flow":["Controller","Service","Repository","Database"],"accent":"#9bd39e"}
+  ]
+}
